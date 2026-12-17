@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000646-A76C-PostCorrespondenceDecidabilityForThreeWordPairs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "660a6eddb12acb692a2880d5a20871edf2947bd49b0c794d4ecd88425d46cfaa",
+      "source": {
+        "revision": "fe101ab200cdbd984afa15219a4aa0e312ef2ae2",
+        "path": "README.md",
+        "sha256": "b28af3d8f073df053a10e570774bcba6a194f0966ad9c401fc618c29ff462889",
+        "authors": [
+          "Turlough Neary"
+        ],
+        "locator": "Page 650, Section 1, Introduction, paragraph beginning “The search for the minimum number of word pairs,” last sentence, three-pair case.",
+        "prior_credit": "The correspondence problem bears Emil L. Post’s name. Turlough Neary records the three-pair question in the 2015 source and proves undecidability for five pairs in Theorem 11. The Formal Conjectures authors give the fixed Lean formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "An instance consists of an indexed list of exactly three pairs of finite words $(u_0,v_0),(u_1,v_1),(u_2,v_2)$ over the binary alphabet $\\{0,1\\}$. A match is a finite index sequence $(i_1,\\ldots,i_m)$ with $m\\ge 1$ and $i_j\\in\\{0,1,2\\}$ for every $j$, such that\n$$\nu_{i_1}\\cdots u_{i_m}=v_{i_1}\\cdots v_{i_m}.\n$$\nDoes there exist a single algorithm that halts on every valid code of such an instance and answers yes exactly when a match exists?",
+          "title": "Decidability of the Post Correspondence Problem for Exactly Three Word Pairs",
+          "value": "A decision procedure or an undecidability proof would settle the three-pair case for every finite alphabet. The Lean proposition fixes both possible answers by asking for a total computable indicator of the existence of a nonempty match."
+        },
+        "zh": {
+          "statement": "一个实例由恰好三对带索引的有限词 $(u_0,v_0),(u_1,v_1),(u_2,v_2)$ 组成，字母表为 $\\{0,1\\}$。匹配指一个有限索引序列 $(i_1,\\ldots,i_m)$，其中 $m\\ge 1$，$i_j\\in\\{0,1,2\\}$ 对每个 $j$ 都成立，并且\n$$\nu_{i_1}\\cdots u_{i_m}=v_{i_1}\\cdots v_{i_m}.\n$$\n是否存在一个统一的算法，对每个此类实例的有效编码都停机，并且当且仅当存在匹配时回答“是”？",
+          "title": "恰有三对词的 Post 对应问题的可判定性",
+          "value": "给出判定算法或证明不可判定，都能解决任意有限字母表上的三对词情形。Lean 命题询问是否存在全定义的可计算示性函数来判定有无非空匹配，因此肯定与否定答案都可用这一命题表达。"
+        }
+      }
+    }
+  }
 }
